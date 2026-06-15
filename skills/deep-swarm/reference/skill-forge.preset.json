@@ -1,0 +1,11 @@
+{
+  "_doc": "skill-forge preset — the deep-swarm profile for archetype 'new-skill'. Use as the profile when the task is 'forge a skill / make this a reusable skill'. A reference first run forged four animation skills (GSAP / data-viz / r3f-3d / lottie); all four passed verify.",
+  "archetype": "new-skill",
+  "expert_agents": ["Motion Engineer", "UI Designer", "UX Architect"],
+  "conventions": "skill-creator conventions: the description must ENCODE trigger_criteria as 'Use when...' phrases so the skill auto-fires; body teaches every pattern with copy-pasteable CURRENT code (verify versions); hard perf + a11y laws; anti-patterns as a 'never' list + a FORBIDDEN-PATTERNS grep gate ('zero hits before done'); reference repos to fetch via docs lookup/WebFetch; premortem mitigations baked as rules. If the new skill overlaps a stale one, state explicitly that this skill SUPERSEDES it.",
+  "build_instruction": "Write the skill to ~/.claude/skills/<target_id>/SKILL.md (run `mkdir -p` first). YAML frontmatter: name + a trigger-encoding description. Body: FRESHNESS/version note if the lib moves fast; the laws; the canonical integration block; each pattern with real code; easing/quality guidance; an anti-patterns 'never' list + grep gate; reference repos; a 'mental verification before done' checklist. Put long examples in ~/.claude/skills/<target_id>/reference/. Dense + expert, never a generic tutorial.",
+  "success_axis": "a developer whose ONLY guidance is this skill produces world-class, current, production-grade output that nails the spec's success_test (e.g. GSAP -> 'build a JARVIS HUD hero'; data-viz -> 'analytics dashboard with an 80k-point scatter'; r3f-3d -> 'draggable 3D product hero, Next 15'; lottie -> 'designer mascot.json scroll-draw').",
+  "route_targets": ["/god", "/design"],
+  "depth": "deep",
+  "_note": "expert_agents must match your own Agent registry display names. The reference run used Motion Engineer / UI Designer / UX Architect; substitute the equivalents you have. The premortem stage is what catches per-library traps (staleness, licensing, name-anchoring, blind handoff) before the build."
+}

@@ -1,0 +1,16 @@
+{
+  "_doc": "Per-repo deep-swarm profile. Baked once via `/deep-swarm init`, lives at .claude/deep-swarm.profile.json. The spine (deep-swarm.js) reads this; it is the ONLY place project personality lives. Copy, fill, drop the _doc/_help keys.",
+  "archetype": "new-skill | feature | audit | migration | design-system | content",
+  "expert_agents": [
+    "EXACT registry agent display names — NOT the design-* CLAUDE.md slugs.",
+    "Design: Motion Engineer, UI Designer, UX Architect.",
+    "Eng: Code Reviewer, Software Architect, Backend Architect, Supabase Specialist, SaaS Professional, Senior Developer, Frontend Developer.",
+    "_help: invalid names silently drop that gauntlet branch — verify against the live registry."
+  ],
+  "conventions": "String pulled from THIS repo's CLAUDE.md during init: design tokens, forbidden patterns, lint/test/CI gates, the stack, the success bar. Injected verbatim into every build + gauntlet prompt so the swarm honors the repo.",
+  "build_instruction": "How to BUILD one target for this archetype. e.g. feature: 'implement the component/endpoint to spec, write tests, run the repo lint+test gate, no git'. audit: 'produce findings with file:line + severity + fix'. new-skill: see skill-forge.preset.json.",
+  "success_axis": "What 'world-class / nails it' means for this repo + archetype — the bar Loop C and Verify judge against.",
+  "route_targets": ["/god", "/design"],
+  "depth": "standard | deep",
+  "budget_note": "optional: cap fan-out width / model tier guidance for cost control"
+}
